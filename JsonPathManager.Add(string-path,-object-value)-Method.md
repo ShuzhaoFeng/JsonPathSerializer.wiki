@@ -24,7 +24,7 @@ The path to the location where the value should be added.
 
 #### Supported Path Syntax
 
-See [JsonPathSerializer Supported Paths](./Supported_Paths).
+See [JsonPathSerializer Supported Paths](./Supported-Paths).
 
 ### `value` : `object`
 
