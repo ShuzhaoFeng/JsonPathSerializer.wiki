@@ -1,6 +1,6 @@
 ## Definition
 
-Remove a value or child from the JsonPathManager root at the specified path, then return the removed value(s).
+Remove a value or child from the JsonPathManager tree, then return the removed value(s).
 
 ### Method Signature
 
