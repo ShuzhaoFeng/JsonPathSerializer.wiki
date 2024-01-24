@@ -2,7 +2,7 @@
 
 ## Definition
 
-Force a value to the JsonPathManager root.
+Force a value to the JsonPathManager tree.
 
 ### Method Signature
 
