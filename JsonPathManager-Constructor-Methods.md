@@ -45,23 +45,7 @@ public IJEnumerable<JToken> Value { get; }
 ```
 
 ```csharp
-public void Add(string path, object value, Priority priority); // v0.3.0 and above
-```
-
-```csharp
 public void Add(string path, object value);
-```
-
-```csharp
-public void Force(string path, object value); // v0.2.0 and above
-```
-
-```csharp
-public void Append(string path, object value, Priority priority); // v0.3.0 and above
-```
-
-```csharp
-public JToken? Remove(string path); // v0.2.0 and above
 ```
 
 ```csharp
@@ -70,6 +54,22 @@ public string Build();
 
 ```csharp
 public void Clear();
+```
+
+```csharp
+public void Force(string path, object value); // v0.2.0 and above
+```
+
+```csharp
+public JToken? Remove(string path); // v0.2.0 and above
+```
+
+```csharp
+public void Add(string path, object value, Priority priority); // v0.3.0 and above
+```
+
+```csharp
+public void Append(string path, object value, Priority priority); // v0.3.0 and above
 ```
 
 ## Supported Versions
