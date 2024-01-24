@@ -45,15 +45,23 @@ public IJEnumerable<JToken> Value { get; }
 ```
 
 ```csharp
+public void Add(string path, object value, Priority priority); // v0.3.0 and above
+```
+
+```csharp
 public void Add(string path, object value);
 ```
 
 ```csharp
-public void Force(string path, object value);
+public void Force(string path, object value); // v0.2.0 and above
 ```
 
 ```csharp
-public JToken? Remove(string path);
+public void Append(string path, object value, Priority priority); // v0.3.0 and above
+```
+
+```csharp
+public JToken? Remove(string path); // v0.2.0 and above
 ```
 
 ```csharp
@@ -69,6 +77,7 @@ public void Clear();
 <details>
 <summary>v0.1.0 (unstable) and above</summary>
   <ul>
+    <li>v0.3.0</li>
     <li>v0.2.0</li>
     <li>v0.1.2</li>
     <li>v0.1.0 (unstable)</li>
