@@ -1,6 +1,6 @@
 ## Definition
 
-Add a value to the JsonPathManager root.
+Add a value to the JsonPathManager root. Equivalent to `JsonPathManager.Add(string path, object value, Priority priority)` with `Priority.Normal`.
 
 ### Method Signature
 
@@ -35,6 +35,7 @@ The value to add at the location specified by the path.
 <details>
 <summary>v0.1.0 (unstable) and above</summary>
   <ul>
+    <li>v0.3.0</li>
     <li>v0.2.0</li>
     <li>v0.1.2</li>
     <li>v0.1.0 (unstable)</li>
