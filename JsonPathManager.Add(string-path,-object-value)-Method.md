@@ -1,6 +1,6 @@
 ## Definition
 
-Add a value to the JsonPathManager root.
+Add a value to the JsonPathManager tree.
 
 If you're using v0.3.0 and above, this method is equivalent to `JsonPathManager.Add(string path, object value, Priority priority)` with `Priority.Normal`.
 
