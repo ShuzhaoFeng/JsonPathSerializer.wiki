@@ -1,6 +1,6 @@
 ## Definition
 
-Add a value to the JsonPathManager root.
+Add a value to the JsonPathManager tree.
 
 ### Method Signature
 
