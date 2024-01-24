@@ -1,3 +1,5 @@
+**Note: as of v0.3.0, this method is obsolete. Use `JsonPathManager.Add(string path, object value, Priority priority)` with `Priority.High` instead to achieve the same functionality.**
+
 ## Definition
 
 Force a value to the JsonPathManager root.
@@ -47,6 +49,7 @@ For example:
 <details>
 <summary>v0.1.2 and above</summary>
   <ul>
+    <li>v0.3.0</li>
     <li>v0.2.0</li>
     <li>v0.1.2</li>
   </ul>
