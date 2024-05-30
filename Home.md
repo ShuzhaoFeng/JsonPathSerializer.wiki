@@ -13,6 +13,7 @@ Below is a few selected important documentations. If you're looking for document
 [Supported Paths](./Supported-Paths)
 
 ## Changelog
+[v1.0.0 Changelog](./v1.0.0-Changelog)
 
 [v0.3.0 Changelog](./v0.3.0-Changelog)
 
